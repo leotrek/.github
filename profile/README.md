@@ -1,25 +1,70 @@
 # LeoTrek
 
-_Real time inteligence in space._
+*Real-time intelligence in space to preserve Earth.*
 
-### Quickstart
+LeoTrek is building the next generation of space computing infrastructure, enabling Earth Observation data to be processed directly in orbit and transforming satellite observations into actionable intelligence.
 
-* :satellite: [Simulation](#simulation)
-* :globe_with_meridians: [Web](#web)
-* :gear: [Workflows](#workflows)
-* :electric_plug: [Platform](#platform)
+Our open-source initiative brings together developers, researchers, and Earth Observation specialists to advance resource-efficient AI and EO processing across cloud, edge, and space computing environments.
 
-### Repository Guide
+## 🌍 Open Source Projects
 
-#### Simulation
+| Repository | Description | Contribute |
+|---|---|---|
+| [EO Toolkit](https://github.com/leotrek/eo-toolkit) | Lightweight Earth Observation data acquisition, preprocessing, multisensor fusion, and geospatial processing. | [Open issues](https://github.com/leotrek/eo-toolkit/issues) |
+| [EO Models](https://github.com/leotrek/eo-models) | Earth Observation AI models, training pipelines, model optimization, and resource-efficient inference. | [Open issues](https://github.com/leotrek/eo-models/issues) |
+| [EO Workflows](https://github.com/leotrek/eo-workflows) | End-to-end, containerized Earth Observation workflows transforming satellite imagery into actionable intelligence. | [Open issues](https://github.com/leotrek/eo-workflows/issues) |
 
-* [LeoDust](https://github.com/leotrek/leodust): High-fidelity simulator for LeoTrek scenarios, built in Go.
+## 🛰️ Research and Development Areas
 
-#### Web
+- Earth Observation and remote sensing
+- Wildfire detection, monitoring, and forecasting
+- Multispectral and multisensor data processing
+- Resource-efficient AI and model optimization
+- Edge AI and onboard satellite processing
+- Geospatial intelligence
+- Performance and energy-efficiency benchmarking
+- Containerized EO workflows
 
-* [leotrek.github.io](https://github.com/leotrek/leotrek.github.io): Public website and static project pages.
+## 🤝 Contribute
 
-#### Workflows
+We welcome contributions from software engineers, AI researchers, Earth Observation specialists, students, and space technology enthusiasts.
 
-* [LeoFlow](https://github.com/leotrek/leoflow): Workflow store and automation tooling in Python.
-* [workflow-examples](https://github.com/leotrek/workflow-examples): Notebook-based examples and workflow experiments.
+Our repositories and contribution issues are designed to be independent, allowing contributors to work simultaneously without waiting for other contributions to be completed.
+
+Each contribution includes defined technical requirements, expected deliverables, testing requirements, and acceptance criteria.
+
+### Getting Started
+
+1. Choose a repository that matches your interests.
+2. Explore its open GitHub issues.
+3. Comment on an issue you would like to work on.
+4. Fork the repository and follow its contribution guidelines.
+5. Submit a pull request.
+
+Contributions of all kinds are welcome, including implementations, research experiments, documentation, testing, and performance benchmarks.
+
+## 🔥 Current Focus: Wildfire Intelligence
+
+Our initial open-source research focuses on enabling faster and more resource-efficient wildfire intelligence from satellite observations:
+
+- Active wildfire detection
+- Wildfire segmentation and perimeter mapping
+- Thermal anomaly detection
+- Optical and thermal data fusion
+- Burned-area mapping
+- Wildfire spread forecasting
+- Lightweight AI inference on resource-constrained devices
+
+These contributions aim to advance the foundations of actionable Earth Observation intelligence.
+
+## 🚀 Our Vision
+
+We envision a future where satellites are not merely data acquisition systems, but intelligent computing platforms capable of transforming observations into actionable insights directly in space.
+
+Through open-source collaboration, we aim to make Earth Observation processing and resource-efficient AI more accessible to the global research and developer community.
+
+---
+
+**LeoTrek AI GmbH · Vienna, Austria**
+
+*From satellite observations to actionable intelligence.*
